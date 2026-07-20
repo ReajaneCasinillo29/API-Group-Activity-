@@ -1,1 +1,3 @@
 # API-Group-Activity-
+
+Welcome to our nutrition and food scanning project! You must first download the most recent version of the repository to your local computer/laptop from GitHub before you can begin. Open the project folder straight in Visual Studio Code after the files have been downloaded. We strongly advise installing the Live Server extension in your Visual Studio Code environment to see your work in action. This api link extracts nutritional data straight from the public Open Food Facts database. By right-clicking your primary HTML file in the editor and choosing Open with Live Server, you can quickly start the program.
