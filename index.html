@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Food Facts Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍎 Open Food Facts Explorer</h1>
+            <p>Discover products, search by name/barcode, or add new entries</p>
+        </header>
+
+        // Dynamic popular products container
+        <section class="landing-section">
+            <h2>🌟 Popular Products</h2>
+            <p class="note">Click any product to view full details</p>
+            <div id="popularProducts" class="products-grid"></div>
+        </section>
+
+        // Search input + results area
+        <section class="search-section">
+            <h2>🔍 Search for a Product</h2>
+            <div class="search-controls">
+                <input type="text" id="searchInput" placeholder="Enter product name or 13-digit barcode">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div id="searchMessage" class="message"></div>
+            <div id="searchResult" class="result-card hidden"></div>
+        </section>
+
+        // Add/update product form
+        <section class="add-section">
+            <h2>➕ Add or Update Product</h2>
+            <p class="note">All fields marked * are required</p>
+            
+            <form id="addForm">
+                // Required unique barcode field
+                <div class="form-group">
+                    <label for="barcode">📦 Product Barcode * (13 digits)</label>
+                    <input type="text" id="barcode" required placeholder="e.g. 0070970474088" maxlength="13">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="productName">📝 Product Name *</label>
+                        <input type="text" id="productName" required placeholder="e.g. Hot Tamales Tropical Heat">
+                    </div>
+                    <div class="form-group">
+                        <label for="brand">🏷️ Brand *</label>
+                        <input type="text" id="brand" required placeholder="e.g. Just Born, Inc.">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="ingredients">🥗 Ingredients (Optional)</label>
+                    <textarea id="ingredients" placeholder="List main ingredients separated by commas..."></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">✅ Submit Product</button>
+            </form>
+
+            <div id="submitMessage" class="message"></div>
+            <div id="submitResult" class="submit-result hidden"></div>
+        </section>
+    </div>
+
+    // External JavaScript logic
+    <script src="script.js"></script>
+</body>
+</html>
